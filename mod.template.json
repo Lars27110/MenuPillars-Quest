@@ -1,0 +1,28 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Lauriethefish/QuestPatcher.QMod/main/QuestPatcher.QMod/Resources/qmod.schema.json",
+  "_QPVersion": "1.1.0",
+  "name": "${mod_name}",
+  "id": "${mod_id}",
+  "author": "Sirspam (Quest port)",
+  "version": "0.1.8",
+  "packageId": "com.beatgames.beatsaber",
+  "packageVersion": "1.40.8_7379",
+  "description": "Brings back the pillars from the 1.13.2 menu environment, with customizable lights (Quest port of MenuPillars by Sirspam).",
+  "dependencies": [
+    {
+      "id": "bsml",
+      "version": "^0.4.55"
+    },
+    {
+      "id": "custom-types",
+      "version": "^0.18.3"
+    }
+  ],
+  "modFiles": [
+    "${binary}"
+  ],
+  "libraryFiles": [],
+  "fileCopies": [],
+  "modloader": "Scotland2",
+  "lateModFiles": []
+}

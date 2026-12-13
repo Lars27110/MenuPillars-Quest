@@ -1,0 +1,3 @@
+C:/Users/ordi2634443/Downloads/MenuPillars/build/CMakeFiles/MenuPillars.dir
+C:/Users/ordi2634443/Downloads/MenuPillars/build/CMakeFiles/edit_cache.dir
+C:/Users/ordi2634443/Downloads/MenuPillars/build/CMakeFiles/rebuild_cache.dir
