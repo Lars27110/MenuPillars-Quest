@@ -31,4 +31,4 @@ Dependencies (all core mods in MBF for 1.40.8): bsml, custom-types, scotland2.
 | SiraUtil config | beatsaber-hook config (`MenuPillars.json`) |
 | FlowCoordinator + menu button | BSML settings menu |
 
-![description](https://github.com/Lars27110/MenuPillars-Quest/blob/main/MenuPillars.jpg?raw=true)
+![logo](https://github.com/Taffeeko/MenuPillars/blob/main/MenuPillars.jpg?raw=true)
